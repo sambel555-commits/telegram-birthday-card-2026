@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>С Днем Рождения!</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Подключаем Telegram Web App SDK -->
+    <script src="https://telegram.org/js/telegram-web-app.js"></script>
+    <!-- Подключаем библиотеку конфетти -->
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+</head>
+<body>
+    <div class="container">
+        <!-- Экран с подарком -->
+        <div id="gift-screen" class="screen">
+            <h1 class="hint">Нажми на подарок! 👇</h1>
+            <div class="gift-container" id="gift-box">
+                <div class="gift">
+                    <div class="lid"></div>
+                    <div class="box"></div>
+                    <div class="bow"></div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Экран поздравления (скрыт по умолчанию) -->
+        <div id="message-screen" class="screen hidden">
+            <h1 class="title">С Днем Рождения! 🎉</h1>
+            <p class="message">Желаю счастья, здоровья и море удачи! Пусть каждый день приносит радость!</p>
+            <div class="cake">🎂</div>
+            <button id="close-btn">Спасибо!</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
